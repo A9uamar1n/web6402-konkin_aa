@@ -1,0 +1,14 @@
+{
+    "name": "chronos-tours-lab5",
+    "version": "1.0.0",
+    "private": true,
+    "description": "ЛР5: события и асинхронные запросы на сайте Chronos Tours",
+    "scripts": {
+        "server": "mock-json-server data.json --port=8000",
+        "site": "http-server . -a 127.0.0.1 -p 8080 -c-1"
+    },
+    "devDependencies": {
+        "http-server": "14.1.1",
+        "mock-json-server": "1.3.6"
+    }
+}
